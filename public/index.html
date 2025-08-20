@@ -1,0 +1,30 @@
+<!-- Install the required modules 
+  npm install  -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Reminder App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>📅 Reminder App</h1>
+    <form id="reminderForm" onsubmit="event.preventDefault(); addReminder();">
+      <input type="number" id="user_id" placeholder="User ID" required />
+      <input type="text" id="message" placeholder="Message" required />
+      <input type="datetime-local" id="time" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <button type="submit">Add Reminder</button>
+    </form>
+    <hr>
+    <h2>Your Reminders</h2>
+    <ul id="reminderList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
